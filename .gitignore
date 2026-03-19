@@ -1,0 +1,14 @@
+# Go
+cli/vibe
+*.exe
+
+# Node
+web/node_modules/
+web/.next/
+web/.env.local
+
+# Prisma
+web/prisma/migrations/
+
+# OS
+.DS_Store
